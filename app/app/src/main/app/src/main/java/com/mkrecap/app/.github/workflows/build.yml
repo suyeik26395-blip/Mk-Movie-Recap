@@ -1,4 +1,4 @@
-name: Build MK Recap APK
+name: Build MK Recap APKname: Build MK Recap APK
 
 on:
   workflow_dispatch:
@@ -9,7 +9,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
